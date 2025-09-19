@@ -1,0 +1,5 @@
+{
+  "name": "Deepfake Detector",
+  "description": "An advanced system using AI to detect deepfake manipulations in photos and videos, and to apply protective digital watermarks to prevent tampering.",
+  "requestFramePermissions": []
+}
